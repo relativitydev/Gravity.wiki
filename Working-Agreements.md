@@ -1,0 +1,5 @@
+This page was created to keep track of the working agreements for this project.  As of right now they are pretty simple but if a decision is made we can update as needed.
+
+# Meetings
+* Weekly - a weekly meeting will take place between @ggachevski and @mrobustelli to discuss the open issue, assign those that are determined to be critical and assign a category to those issues that need it.  This main purpose of this is to make sure there is progress around the project.  With the goal of weekly, it may be more or less frequent based on availability and demand.
+* Monthly - a monthly meeting will take place for all those interested to discuss any issues that are better suited for a group discussion and to bring up any issues around the way the group works together.  @mrobustelli will initially set the meetings and the agenda.  If you have something you would like brought up, please reach out to him.
