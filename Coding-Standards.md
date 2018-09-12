@@ -8,10 +8,14 @@ We have added an editor.config file that will help enforce some of these standar
 
 ## Casing
 
-| Token           | Casing Style | Example                    |
-|-----------------|--------------|----------------------------|
-| Types           | Pascal       | public class SomeClass     |
-| Methods         | Pascal       | private int SomeFunction() |
-| Local Variables | Camel        | int myVariable             |
+| Token                     | Casing Style                                       | Example                                           |
+|---------------------------|----------------------------------------------------|---------------------------------------------------|
+| Types                     | Pascal                                             | public class SomeClass                            |
+| Methods                   | Pascal                                             | private int SomeFunction()                        |
+| Local  Variables          | Camel                                              | int myVariable                                    |
+| Method  Arguments         | Camel                                              | protected void SomeSubroutine(Object myParameter) |
+| Private Memeber Variables | Camel, underscore prefix                           | private int _myCounter                            |
+| Private Constants         | All caps,  underscore-seperated, underscore-prefix | private const String _EMPLOYEE_FIRST_NAME         |
+| Non-private Constants     | All caps, underscore-seperated, no prefix          | private const String PATH_TO_IMPORTANT_FILE       |
 
 Work in progress
