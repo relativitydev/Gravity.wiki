@@ -12,7 +12,7 @@ We have added an editor.config file that will help enforce some of these standar
 |---------------------------|----------------------------------------------------|---------------------------------------------------|
 | Types                     | Pascal                                             | public class SomeClass                            |
 | Methods                   | Pascal                                             | private int SomeFunction()                        |
-| Local  Variables          | Camel                                              | int myVariable                                    |
+| Local  Variables          | Camel                                              | var myVariable                                    |
 | Method  Arguments         | Camel                                              | protected void SomeSubroutine(Object myParameter) |
 | Private Memeber Variables | Camel, underscore prefix                           | private int _myCounter                            |
 | Private Constants         | All caps,  underscore-seperated, underscore-prefix | private const String _EMPLOYEE_FIRST_NAME         |
