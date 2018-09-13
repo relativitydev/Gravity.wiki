@@ -18,4 +18,30 @@ We have added an editor.config file that will help enforce some of these standar
 | Private Constants         | All caps,  underscore-seperated, underscore-prefix | private const String _EMPLOYEE_FIRST_NAME         |
 | Non-private Constants     | All caps, underscore-seperated, no prefix          | private const String PATH_TO_IMPORTANT_FILE       |
 
+## Constructors
+Do not perform any work in a constructor that could throw an exception.
+Do not perform work in a constructor that hits an external dependency, including but not limited to:
+* Filesystem access
+* Network access
+* Threading
+
+## Documentation
+Never use /* and */ to comment, use // <br/>
+`//Good` <br/>
+`/* Bad */`
+
+Indent comments at the same level of indentation of the code being documented, and use XML-style comments where applicable.
+
+Avoid comments that explain the obvious.  Code should be self-explanatory.  Good code with readable variable and method names should not require comments.
+
+Document only operational assumptions, algorithm insights and the like.
+
+Do not check in commented-out code.
+
+Code level comments should be in full, grammatically correct sentences. Punctuate, capitalize, etc. Avoid jargon and shorthand.
+
+Do not check in empty XML comments.
+
+Use the //TODO: and //HACK: comments to force IDE tasks: 
+
 Work in progress
